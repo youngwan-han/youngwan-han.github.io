@@ -77,7 +77,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .how{font-size:15px;line-height:1.7;color:var(--mist)}
 .ctl{position:absolute;inset:0;display:flex;justify-content:flex-end;align-items:flex-end;padding-bottom:var(--foot,8%);pointer-events:none}
 .pen{width:340px}
-.pen div{display:flex;gap:6px}
+.pen div{display:inline-flex;flex-direction:column;gap:6px}
 .pen .btn{pointer-events:auto;gap:6px;min-height:32px;padding:0 11px;font-size:13.5px;border-radius:5px;border-color:#8a78e2;background:#1a0f45e6}
 .pen .btn:hover{border-color:var(--gold);background:#2a1a66}
 .pen svg{width:10px;height:10px;fill:#8a78e2;transition:transform .3s}
@@ -438,7 +438,7 @@ html[data-fx~=night] .hero,html[data-fx~=night] .bar,html[data-fx~=night] .top{-
   .icons{margin:0;width:100%}
   .hero .base{padding-top:20px;padding-bottom:44px}
   .field{height:270px}
-  .pen{width:auto}.pen div{flex-direction:column;gap:8px}.pen .btn{min-height:34px}
+  .pen{width:auto}.pen div{gap:8px}.pen .btn{min-height:34px}
   .cta{gap:8px}.cta .btn{padding:0 14px;font-size:15px}
   .dev text{font-size:24px}.states text{font-size:29px}#p-mw svg text{font-size:17px}
   .halves,.kit,.bench,.two,.plots{grid-template-columns:minmax(0,1fr)}
@@ -484,7 +484,7 @@ html[data-fx~=night] .hero,html[data-fx~=night] .bar,html[data-fx~=night] .top{-
     </ul>
   </div>
   <div class="field"><canvas role="img" aria-label="작은 화살표 수천 개가 모여 YOUNGWAN HAN을 쓴 그림"></canvas>
-    <div class="wrap ctl"><div class="pen"><div><button class="btn" id="erase" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11 1.2 2.4h9.6Z"/></svg><span>지우기</span></button><button class="btn" id="write" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1l4.8 8.6H1.2Z"/></svg><span>이름 쓰기</span></button></div></div></div>
+    <div class="wrap ctl"><div class="pen"><div><button class="btn" id="write" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1l4.8 8.6H1.2Z"/></svg><span>이름 쓰기</span></button><button class="btn" id="erase" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11 1.2 2.4h9.6Z"/></svg><span>지우기</span></button></div></div></div>
   </div>
   <div class="wrap base">
     <div>
